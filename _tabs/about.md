@@ -39,6 +39,5 @@ Cześć! Nazywam się **Bartłomiej Chyra** i jestem studentem III roku informat
 
 * **E-mail:** `bartekchyra@gmail.com`
 * **Lokalizacja:** okolice Katowic, Polska
-* **Języki:** polski, angielski (B2)
+* **Języki:** polski, angielski (B2), Niemiecki (A2)
 * **Prawo jazdy:** kat. B
-~~~~[cite: 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
