@@ -1,6 +1,6 @@
 ---
 title: "Ściągawka SOC L1: Windows Event ID oraz filtry Wireshark"
-date: 2026-12-05 18:00:00 +0100
+date: 2026-12-04 18:00:00 +0100
 categories: [Notes & Cheat Sheets, Blue Team]
 tags: [soc, windows-events, wireshark, network, logs, blue-team]
 ---
