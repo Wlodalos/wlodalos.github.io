@@ -42,10 +42,3 @@ Cześć! Nazywam się **Bartłomiej Chyra** i jestem studentem III roku informat
 * **Języki:** polski, angielski (B2)
 * **Prawo jazdy:** kat. B
 ~~~~[cite: 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
-
-### Co warto zrobić po zapisaniu `_tabs/about.md`
-1. Zatwierdź zmianę przez **Commit changes...** i poczekaj na zakończenie budowania strony w zakładce **Actions**.
-2. Wejdź na stronę, odśwież ją (`Ctrl + F5`) i kliknij **ABOUT** w lewym menu, aby sprawdzić układ nagłówków i list.
-3. Jeśli nie chcesz podawać publicznie numeru telefonu lub dokładnej daty urodzenia na stronie WWW, ten szablon pomija oba te dane (zostawia tylko e-mail, lokalizację, języki i prawo jazdy)[cite: 24].
-
-Gdybyś chciał coś w tej sekcji dopisać, skrócić pod rekruterów SOC L1 albo zmienić kolejność sekcji – daj znać.
